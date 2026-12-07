@@ -1,0 +1,407 @@
+# Kids and Family
+1964|Supercalifragilisticexpialidocious|Julie Andrews
+1966|Yellow Submarine|The Beatles
+1967|The Bare Necessities|Phil Harris
+1968|Chitty Chitty Bang Bang|Dick Van Dyke
+1970|Rubber Duckie|Ernie
+1971|Pure Imagination|Gene Wilder
+1972|The Candy Man|Sammy Davis Jr.
+1976|Down by the Bay|Raffi
+1979|Rainbow Connection|Kermit
+1980|Baby Beluga|Raffi
+1986|Somewhere Out There|Linda Ronstadt
+1989|Under the Sea|Samuel E. Wright
+1991|Be Our Guest|Angela Lansbury
+1992|A Whole New World|Brad Kane
+1994|Hakuna Matata|Nathan Lane
+1999|You'll Be In My Heart|Phil Collins
+2001|I'm a Believer|Smash Mouth
+2006|We're All In This Together|High School Musical Cast
+2006|The Best of Both Worlds|Hannah Montana
+2010|I See the Light|Mandy Moore
+2013|Do You Want to Build a Snowman?|Kristen Bell
+2014|Everything Is AWESOME!!!|Tegan and Sara
+2016|Baby Shark|Pinkfong
+2016|CAN'T STOP THE FEELING!|Justin Timberlake
+2016|You're Welcome|Dwayne Johnson
+2018|A Million Dreams|P!nk
+2019|Into the Unknown|Idina Menzel
+2021|Surface Pressure|Jessica Darrow
+2021|Dos Oruguitas|Sebastián Yatra
+2023|This Wish|Ariana DeBose
+# Pop
+2008|Love Story|Taylor Swift
+2010|Firework|Katy Perry
+2012|Call Me Maybe|Carly Rae Jepsen
+2020|Dynamite|BTS
+1963|Be My Baby|The Ronettes
+1964|I Want to Hold Your Hand|The Beatles
+1966|These Boots Are Made for Walkin'|Nancy Sinatra
+1970|(They Long to Be) Close to You|Carpenters
+1971|It's Too Late|Carole King
+1972|Crocodile Rock|Elton John
+1976|Dancing Queen|ABBA
+1982|Billie Jean|Michael Jackson
+1983|Girls Just Want to Have Fun|Cyndi Lauper
+1984|Wake Me Up Before You Go-Go|Wham!
+1987|I Wanna Dance with Somebody (Who Loves Me)|Whitney Houston
+1987|Never Gonna Give You Up|Rick Astley
+1996|Wannabe|Spice Girls
+1997|My Heart Will Go On|Celine Dion
+1998|...Baby One More Time|Britney Spears
+1999|I Want It That Way|Backstreet Boys
+2000|Bye Bye Bye|*NSYNC
+2002|Complicated|Avril Lavigne
+2004|Since U Been Gone|Kelly Clarkson
+2010|Rolling in the Deep|Adele
+2010|Just the Way You Are|Bruno Mars
+2013|Happy|Pharrell Williams
+2014|Shake It Off|Taylor Swift
+2020|Levitating|Dua Lipa
+2022|As It Was|Harry Styles
+2023|Flowers|Miley Cyrus
+2024|BIRDS OF A FEATHER|Billie Eilish
+# Rock
+1964|Do Wah Diddy Diddy|Manfred Mann
+1977|We Will Rock You|Queen
+2005|How to Save a Life|The Fray
+1964|You Really Got Me|The Kinks
+1966|Good Vibrations|The Beach Boys
+1969|Bad Moon Rising|Creedence Clearwater Revival
+1971|Stairway to Heaven|Led Zeppelin
+1973|Dream On|Aerosmith
+1974|Sweet Home Alabama|Lynyrd Skynyrd
+1977|Dreams|Fleetwood Mac
+1976|More Than a Feeling|Boston
+1981|Don't Stop Believin'|Journey
+1982|Eye of the Tiger|Survivor
+1983|Every Breath You Take|The Police
+1984|Jump|Van Halen
+1984|Dancing in the Dark|Bruce Springsteen
+1986|Livin' on a Prayer|Bon Jovi
+1987|Sweet Child O' Mine|Guns N' Roses
+1991|Smells Like Teen Spirit|Nirvana
+1991|Losing My Religion|R.E.M.
+1995|Wonderwall|Oasis
+1999|All Star|Smash Mouth
+2000|In the End|Linkin Park
+2001|How You Remind Me|Nickelback
+2004|Boulevard of Broken Dreams|Green Day
+2008|Viva la Vida|Coldplay
+2012|Radioactive|Imagine Dragons
+2015|Stressed Out|twenty one pilots
+2017|Feel It Still|Portugal. The Man
+# Country
+1994|I Swear|John Michael Montgomery
+2010|The House That Built Me|Miranda Lambert
+2016|Humble and Kind|Tim McGraw
+2022|Heart Like A Truck|Lainey Wilson
+1963|Ring of Fire|Johnny Cash
+1961|Crazy|Patsy Cline
+1965|King of the Road|Roger Miller
+1968|Stand By Your Man|Tammy Wynette
+1970|Coal Miner's Daughter|Loretta Lynn
+1971|Take Me Home, Country Roads|John Denver
+1973|Jolene|Dolly Parton
+1975|Rhinestone Cowboy|Glen Campbell
+1978|The Gambler|Kenny Rogers
+1980|On the Road Again|Willie Nelson
+1980|He Stopped Loving Her Today|George Jones
+1984|Mama He's Crazy|The Judds
+1987|Forever and Ever, Amen|Randy Travis
+1987|All My Ex's Live in Texas|George Strait
+1992|Achy Breaky Heart|Billy Ray Cyrus
+1992|Boot Scootin' Boogie|Brooks & Dunn
+1995|Any Man of Mine|Shania Twain
+1998|Wide Open Spaces|The Chicks
+2000|I Hope You Dance|Lee Ann Womack
+# R&B and Soul
+1965|I Got You (I Feel Good)|James Brown
+2003|If I Ain't Got You|Alicia Keys
+2008|Halo|Beyoncé
+1961|Stand By Me|Ben E. King
+1964|My Girl|The Temptations
+1964|Where Did Our Love Go|The Supremes
+1967|Respect|Aretha Franklin
+1968|(Sittin' On) The Dock of the Bay|Otis Redding
+1968|I Heard It Through the Grapevine|Marvin Gaye
+1970|I Want You Back|The Jackson 5
+1971|Let's Stay Together|Al Green
+1972|Superstition|Stevie Wonder
+1972|Lean on Me|Bill Withers
+1973|Midnight Train to Georgia|Gladys Knight & The Pips
+1978|September|Earth, Wind & Fire
+1983|All Night Long (All Night)|Lionel Richie
+1984|What's Love Got to Do with It|Tina Turner
+1992|End of the Road|Boyz II Men
+1995|Fantasy|Mariah Carey
+1996|Un-Break My Heart|Toni Braxton
+2001|Fallin'|Alicia Keys
+2005|We Belong Together|Mariah Carey
+2007|No One|Alicia Keys
+2013|All of Me|John Legend
+2018|Best Part|Daniel Caesar
+# Hip Hop
+1988|Parents Just Don't Understand|DJ Jazzy Jeff & The Fresh Prince
+1986|It's Tricky|Run-DMC
+1993|Whoomp! (There It Is)|Tag Team
+1997|Men In Black|Will Smith
+2003|Where Is the Love?|Black Eyed Peas
+2011|Can't Hold Us|Macklemore & Ryan Lewis
+2017|Glorious|Macklemore
+2018|Sunflower|Post Malone
+2020|Deep End|Lecrae
+1990|U Can't Touch This|MC Hammer
+1990|Ice Ice Baby|Vanilla Ice
+1992|Jump|Kris Kross
+1997|Gettin' Jiggy Wit It|Will Smith
+# Disco and Dance
+2020|Head & Heart|Joel Corry
+1974|Kung Fu Fighting|Carl Douglas
+1975|The Hustle|Van McCoy
+1977|Stayin' Alive|Bee Gees
+1977|I Feel Love|Donna Summer
+1978|I Will Survive|Gloria Gaynor
+1978|Le Freak|Chic
+1978|Y.M.C.A.|Village People
+1979|We Are Family|Sister Sledge
+1980|Funkytown|Lipps Inc.
+1981|Tainted Love|Soft Cell
+1983|Blue Monday|New Order
+1983|Sweet Dreams (Are Made of This)|Eurythmics
+1990|Vogue|Madonna
+1992|Rhythm Is a Dancer|SNAP!
+1993|What Is Love|Haddaway
+1998|Believe|Cher
+1998|Blue (Da Ba Dee)|Eiffel 65
+2000|One More Time|Daft Punk
+2001|Can't Get You Out of My Head|Kylie Minogue
+2009|I Gotta Feeling|Black Eyed Peas
+2011|We Found Love|Rihanna
+2013|Wake Me Up|Avicii
+2015|Lean On|Major Lazer
+2018|One Kiss|Calvin Harris
+# Gospel and Christian
+1968|Oh Happy Day|The Edwin Hawkins Singers
+1967|How Great Thou Art|Elvis Presley
+1972|I'll Take You There|The Staple Singers
+1972|Amazing Grace|Aretha Franklin
+1982|El Shaddai|Amy Grant
+1990|Place In This World|Michael W. Smith
+1995|Jesus Freak|dc Talk
+1997|Stomp|Kirk Franklin
+1999|Dive|Steven Curtis Chapman
+2001|I Can Only Imagine|MercyMe
+2004|Blessed Be Your Name|Matt Redman
+2007|Never Would Have Made It|Marvin Sapp
+2005|Jesus, Take the Wheel|Carrie Underwood
+2010|Blessings|Laura Story
+2011|10,000 Reasons (Bless the Lord)|Matt Redman
+2013|Oceans (Where Feet May Fail)|Hillsong UNITED
+2015|Good Good Father|Chris Tomlin
+2017|Reckless Love|Cory Asbury
+2018|You Say|Lauren Daigle
+2020|Graves Into Gardens|Elevation Worship
+2021|Jireh|Elevation Worship
+2022|Goodness of God|CeCe Winans
+2024|That's Who I Praise|Brandon Lake
+# Latin
+1966|Guantanamera|The Sandpipers
+1973|Eres Tú|Mocedades
+1988|Bamboléo|Gipsy Kings
+2001|Color Esperanza|Diego Torres
+2010|Waka Waka (This Time for Africa)|Shakira
+2020|Vida de Rico|Camilo
+2022|La Bachata|Manuel Turizo
+1964|The Girl from Ipanema|Stan Getz
+1963|Oye Cómo Va|Tito Puente
+1970|Feliz Navidad|José Feliciano
+1970|Black Magic Woman|Santana
+1985|Conga|Miami Sound Machine
+1987|La Bamba|Los Lobos
+1994|Bidi Bidi Bom Bom|Selena
+1993|Macarena (Bayside Boys Mix)|Los del Río
+1998|La Vida Es Un Carnaval|Celia Cruz
+1999|Livin' la Vida Loca|Ricky Martin
+1999|Smooth|Santana
+2001|Whenever, Wherever|Shakira
+2006|Hips Don't Lie|Shakira
+2013|Vivir Mi Vida|Marc Anthony
+2017|Despacito|Luis Fonsi
+2017|Mi Gente|J Balvin
+# Jazz and Blues
+1961|At Last|Etta James
+1961|Take Five|The Dave Brubeck Quartet
+1964|Hello, Dolly!|Louis Armstrong
+1965|Feeling Good|Nina Simone
+1967|What a Wonderful World|Louis Armstrong
+1967|Born Under a Bad Sign|Albert King
+1969|The Thrill Is Gone|B.B. King
+1977|Birdland|Weather Report
+1977|Feels So Good|Chuck Mangione
+1980|Give Me the Night|George Benson
+1983|Pride and Joy|Stevie Ray Vaughan
+1983|Rockit|Herbie Hancock
+1988|Don't Worry Be Happy|Bobby McFerrin
+1991|Something to Talk About|Bonnie Raitt
+1991|Unforgettable|Natalie Cole
+1986|Songbird|Kenny G
+2002|Don't Know Why|Norah Jones
+2003|The Look of Love|Diana Krall
+2005|Home|Michael Bublé
+2013|Liquid Spirit|Gregory Porter
+2022|From the Start|Laufey
+# Reggae
+1980|The Tide Is High|Blondie
+1993|Can't Help Falling In Love|UB40
+1964|My Boy Lollipop|Millie Small
+1968|Israelites|Desmond Dekker
+1972|I Can See Clearly Now|Johnny Nash
+1972|The Harder They Come|Jimmy Cliff
+1973|Get Up, Stand Up|Bob Marley & The Wailers
+1977|Three Little Birds|Bob Marley & The Wailers
+1982|Electric Avenue|Eddy Grant
+2013|Rude|MAGIC!
+2019|Toast|Koffee
+# Folk and Acoustic
+1962|Blowin' in the Wind|Bob Dylan
+1963|Puff, the Magic Dragon|Peter, Paul and Mary
+1965|Mr. Tambourine Man|The Byrds
+1964|The Sound of Silence|Simon & Garfunkel
+1965|California Dreamin'|The Mamas & The Papas
+1970|Big Yellow Taxi|Joni Mitchell
+1970|Fire and Rain|James Taylor
+1971|American Pie|Don McLean
+1972|Heart of Gold|Neil Young
+1974|Cat's in the Cradle|Harry Chapin
+1976|The Wreck of the Edmund Fitzgerald|Gordon Lightfoot
+1987|Luka|Suzanne Vega
+1988|Fast Car|Tracy Chapman
+1997|You Were Meant for Me|Jewel
+1997|Sunny Came Home|Shawn Colvin
+2005|You're Beautiful|James Blunt
+2007|Bubbly|Colbie Caillat
+2008|I'm Yours|Jason Mraz
+2012|Ho Hey|The Lumineers
+2012|Home|Phillip Phillips
+2013|Let Her Go|Passenger
+# Movies and Musicals
+1964|A Spoonful of Sugar|Julie Andrews
+1965|My Favorite Things|Julie Andrews
+1967|Mrs. Robinson|Simon & Garfunkel
+1969|Raindrops Keep Fallin' on My Head|B.J. Thomas
+1973|The Way We Were|Barbra Streisand
+1978|You're the One That I Want|John Travolta
+1978|Grease|Frankie Valli
+1980|9 to 5|Dolly Parton
+1983|Flashdance... What a Feeling|Irene Cara
+1984|Ghostbusters|Ray Parker Jr.
+1984|Footloose|Kenny Loggins
+1985|The Power of Love|Huey Lewis & The News
+1986|Danger Zone|Kenny Loggins
+1992|I Will Always Love You|Whitney Houston
+1994|Circle of Life|Carmen Twillie
+1995|You've Got a Friend in Me|Randy Newman
+1995|Kiss from a Rose|Seal
+1998|I Don't Want to Miss a Thing|Aerosmith
+2003|Defying Gravity|Idina Menzel
+2007|You Can't Stop the Beat|Nikki Blonsky
+2012|Skyfall|Adele
+2013|Let It Go|Idina Menzel
+2015|See You Again|Wiz Khalifa
+2016|How Far I'll Go|Auli'i Cravalho
+2017|This Is Me|Keala Settle
+2018|Shallow|Lady Gaga
+2021|We Don't Talk About Bruno|Carolina Gaitán
+2023|What Was I Made For?|Billie Eilish
+2025|Golden|HUNTR/X
+# Pop, grown-up
+1969|Sugar, Sugar|The Archies
+1984|Like a Virgin|Madonna
+2008|I Kissed a Girl|Katy Perry
+2008|Poker Face|Lady Gaga
+2017|Shape of You|Ed Sheeran
+2019|Blinding Lights|The Weeknd
+2021|drivers license|Olivia Rodrigo
+2024|Espresso|Sabrina Carpenter
+# Rock, grown-up
+1964|The House of the Rising Sun|The Animals
+1965|(I Can't Get No) Satisfaction|The Rolling Stones
+1967|Light My Fire|The Doors
+1975|Bohemian Rhapsody|Queen
+1976|Hotel California|Eagles
+1980|You Shook Me All Night Long|AC/DC
+1994|Zombie|The Cranberries
+2003|Mr. Brightside|The Killers
+2020|Bang!|AJR
+2021|Beggin'|Måneskin
+# Country, grown-up
+1993|Chattahoochee|Alan Jackson
+2005|Before He Cheats|Carrie Underwood
+2008|Chicken Fried|Zac Brown Band
+2009|Need You Now|Lady A
+2012|Cruise|Florida Georgia Line
+2015|Tennessee Whiskey|Chris Stapleton
+2017|Body Like a Back Road|Sam Hunt
+2019|Beautiful Crazy|Luke Combs
+2020|I Hope|Gabby Barrett
+2023|Last Night|Morgan Wallen
+2024|A Bar Song (Tipsy)|Shaboozey
+# R&B and Soul, grown-up
+1982|Sexual Healing|Marvin Gaye
+1986|Kiss|Prince
+1994|Waterfalls|TLC
+2003|Crazy in Love|Beyoncé
+2004|Yeah!|Usher
+2006|Irreplaceable|Beyoncé
+2017|That's What I Like|Bruno Mars
+2021|Leave The Door Open|Silk Sonic
+2022|Kill Bill|SZA
+# Hip Hop, grown-up
+1979|Rapper's Delight|The Sugarhill Gang
+1982|The Message|Grandmaster Flash
+1986|Walk This Way|Run-DMC
+1987|Push It|Salt-N-Pepa
+1989|Wild Thing|Tone-Loc
+1991|Summertime|DJ Jazzy Jeff & The Fresh Prince
+1995|Gangsta's Paradise|Coolio
+2000|Ms. Jackson|OutKast
+2002|Lose Yourself|Eminem
+2003|Hey Ya!|OutKast
+2005|Gold Digger|Kanye West
+2009|Empire State of Mind|JAY-Z
+2010|Super Bass|Nicki Minaj
+2012|Thrift Shop|Macklemore & Ryan Lewis
+2015|Hotline Bling|Drake
+2018|God's Plan|Drake
+2019|Old Town Road|Lil Nas X
+2023|Paint The Town Red|Doja Cat
+# Disco and Dance, grown-up
+1990|Gonna Make You Sweat (Everybody Dance Now)|C+C Music Factory
+2011|Party Rock Anthem|LMFAO
+2016|Closer|The Chainsmokers
+2022|I'm Good (Blue)|David Guetta
+2023|Padam Padam|Kylie Minogue
+# Latin, grown-up
+1978|Pedro Navaja|Rubén Blades
+2004|Gasolina|Daddy Yankee
+2014|Bailando|Enrique Iglesias
+2020|Dákiti|Bad Bunny
+2021|Todo De Ti|Rauw Alejandro
+2023|TQG|KAROL G
+# Jazz and Blues, grown-up
+1962|Boom Boom|John Lee Hooker
+# Reggae, grown-up
+1982|Pass the Dutchie|Musical Youth
+1983|Red Red Wine|UB40
+1992|Informer|Snow
+1993|Sweat (A La La La La Long)|Inner Circle
+1993|All That She Wants|Ace of Base
+1995|Boombastic|Shaggy
+2000|It Wasn't Me|Shaggy
+2002|Get Busy|Sean Paul
+2005|Welcome to Jamrock|Damian Marley
+# Folk and Acoustic, grown-up
+2009|Little Lion Man|Mumford & Sons
+2022|Stick Season|Noah Kahan
+2022|Something in the Orange|Zach Bryan

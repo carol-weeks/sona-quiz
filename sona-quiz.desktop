@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Sona Quiz
+GenericName=Music Quiz
+Comment=Guess songs from the 1960s to now. Works with screen readers.
+Exec=sona-quiz
+Icon=applications-multimedia
+Terminal=false
+Categories=Game;Accessibility;GTK;
+Keywords=music;song;quiz;trivia;blind;accessible;
